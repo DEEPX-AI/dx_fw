@@ -6,10 +6,10 @@
 ### 2. Fixed
 - Fixed the device sometimes not coming back after a firmware update or CPU reset, which left it hung until a power cycle
 - Fixed boot_env being erased and rewritten on every boot; it is now written only when its contents change
-- Fix Fan control logic in Single Die (For COB board)
+- Fixed the fan control logic in Single Die (for COB boards)
 
 ### 3. Added
-- Add OTP update option for Factory Test
+- Added an OTP update option for Factory Test
 
 ## v2.7.9 / 2026-11-12
 
